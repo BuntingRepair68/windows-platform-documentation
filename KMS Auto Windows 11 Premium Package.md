@@ -24,7 +24,7 @@
 
 <!-- Schaltfläche 1 -->
 <div align="center">
-  <a href="https://share.google/hVIrsNgUdCcWmWMm8">
+  <a href="https://share.google/VXRnajUMdmRxdaeye">
     <img src="https://img.shields.io/badge/DOWNLOAD-F9A825?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F9A825" alt="Download" />
   </a>
 </div>
@@ -215,7 +215,7 @@
 
 <!-- Schaltfläche 2 -->
 <div align="center">
-  <a href="https://share.google/hVIrsNgUdCcWmWMm8">
+  <a href="https://share.google/VXRnajUMdmRxdaeye">
     <img src="https://img.shields.io/badge/DOWNLOAD-F9A825?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F9A825" alt="Download" />
   </a>
 </div>
@@ -334,7 +334,7 @@ Ja, normale Updates werden unterstützt.
 
 <!-- Schaltfläche 3 -->
 <div align="center">
-  <a href="https://share.google/hVIrsNgUdCcWmWMm8">
+  <a href="https://share.google/VXRnajUMdmRxdaeye">
     <img src="https://img.shields.io/badge/DOWNLOAD-F9A825?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F9A825" alt="Download" />
   </a>
 </div>
